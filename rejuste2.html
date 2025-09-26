@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         let salario = parseFloat(prompt("informe salario"));
+        if(salario <= 1500){
+            let reajuste = salario * (15/100);
+            let novosalario = salario + reajuste;
+            alert("o novo salario é" + novosalario);
+        } else if (salario > 1500 && salario < 2000) {
+            let reajuste = salario * (10/100);
+            let novosalario = salario + reajuste;
+            alert("o novo salario é" + novosalario);
+        } else if (salario > 2000) {
+            let reajuste = salario * (5/100);
+            let novosalario = salario + reajuste;
+            alert("o novo salario é" + novosalario);
+        }
+    </script>
+</body>
+</html>
